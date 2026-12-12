@@ -1,0 +1,6 @@
+# Wallpaper themes bundle patch: inserts one Host row for this package.
+# The browser half (dsh.client) owns every visible surface; the Host row is the
+# switch that loads it. Toggle it under Settings -> Plugins.
+- insert:
+    - id: wallpaper-themes
+      name: 'dsh-wallpaper-themes'

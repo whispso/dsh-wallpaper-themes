@@ -1,0 +1,47 @@
+﻿{
+  "name": "dsh-wallpaper-themes",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Wallpaper themes for the DSH web GUI: hand-drawn animated wallpapers, real video wallpapers, static photo wallpapers, dominant-colour sets, wallpaper import, a bottom-right colour palette and three motion modes over a translucent glass shell.",
+  "keywords": [
+    "dsh",
+    "cordis",
+    "theme",
+    "wallpaper",
+    "plugin"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "assets/*",
+    "locale/*.json",
+    "README.md",
+    "CREDITS.md",
+    "icon.svg"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
+

@@ -1,0 +1,24 @@
+﻿{
+  "meta": {
+    "title": "Wallpaper themes",
+    "description": "Dresses the dsh window in a wallpaper: this build offers 4 animated wallpapers (Aurora dome, Star drift, Moon tide, Neon night), 6 dominant-colour wallpapers (Deep sea, Dusk violet, Pine shade, Ember, Moon white, Graphite), and 2 genuinely animated video wallpapers (Kitten walk, Puppy on the lawn) sharing the Animated group with the four hand-drawn ones, plus a new Static wallpapers group with 4 Pexels photos (Kitten gaze, Sleepy kitten, Pastel clouds, Cherry sky). All Pexels media is free-licensed, see CREDITS.md.  After installing, press the Wallpaper themes button at the foot of the sidebar, directly above the user name, to open the gallery in place, or open Settings → General → Wallpaper themes to switch the wallpaper on or off, press Change wallpaper to pick from the gallery, and use Glass strength to set how translucent the panels are. The My wallpapers group offers Import wallpaper for local png / jpg / webp / gif / avif files (up to 20 MB each, 30 files), stored in the app's local data directory and never uploaded; the import service loads only after fully quitting and restarting the app once. The wallpaper panel also has a palette button pinned in its bottom-right corner for a solid background, with panels and text auto-tuned to stay readable (it is not a gallery entry); the Motion control at the foot of the gallery defaults to Light (almost no GPU cost), with Full and Off available. The Aurora dome wallpaper is enabled by default. The choice applies immediately and is stored in this browser (a cookie); nothing is sent anywhere. Wallpapers and glass panels are layered through theme tokens, so the built-in light/dark themes stay intact; if another theme plugin overrides the same tokens, the layer enabled last wins. Interface copy ships in Chinese and English; other languages fall back to English."
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
